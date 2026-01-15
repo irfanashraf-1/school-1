@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>schoolform</title>
+        <style>
+            *{
+            }
+        .container{
+            display: flex;
+            align-self: center;
+            margin-left: 10%;
+            margin-right: 10%;
+            margin-top: 60px;
+            
+                
+        }
+        .heading{
+            color: rgb(40, 32, 135);
+            margin: auto;
+            width:100%;
+            text-align: center;
+            text-decoration: solid;
+            font-size:75px;
+        }
+        .form{
+            width: 100%;
+        }
+        .name-div{
+            width: 100%;
+        }
+        .class{
+            width: 100%;
+        }
+        .class-box{
+            width: 880px;
+        }
+
+
+
+        
+       
+
+    </style>
+    </head>
+    <body>
+        <ul style="list-style-type: none;">
+            <li>
+                <a href="schoolpage.html">Home</a>
+            </li>
+        </ul>
+        <h1 class="heading">National Public School Ernakulam</h1>
+        <div class="container">
+            <form action="school-table.html" class="form">
+                <div class="name-div">
+                    <label 
+                     for>Student's Name:</label>
+                    <input class="name-input" type="text" required style="width: 80%;">
+                </div>
+                <br><br>
+                <div class="class">
+                    <label >Class you want apply
+                        for:</label>
+                    <select class="class-box" id>
+                        <option value>1</option>
+                        <option value>2</option>
+                        <option value>3</option>
+                        <option value>4</option>
+                        <option value>5</option>
+                        <option value>6</option>
+                        <option value>7</option>
+                        <option value>8</option>
+                    </select>
+                </div>
+                <br><br>
+                <div><label for>Student's DOB:</label>
+                <input type="date" style="width: 940px;"></div>
+                <br><br> 
+                <div><label for>Father's name:</label>
+                <input type="text"  style="width: 945px;"></div>
+                <br><br>
+                <div> <label for>Mother's name:</label>
+                <input type="text"  style="width: 940px;"></div>
+                <br><br>
+                <div>
+                    <label for> Current Address:</label>
+                    <input type="text" placeholder="House no."><br><br>
+                    <div style="margin-left: 112px;"><input type="text" placeholder="Area/Locality"><br><br>
+                    <input type="text" placeholder="city"><br><br>
+                    <input type="text" placeholder="District"><br><br>
+                    <input type="text" placeholder="State"><br><br>
+                    <input type="text" placeholder="Country"></div>
+                    
+                </div>
+                <br><br>
+                <div><label for>Phone:</label>
+                <input type="number"  style="width: 990px;" ></div>
+                <br><br>
+                <div> <label for>E-mail: </label>
+                <input type="email"  style="width: 990px;"></div>
+                <br><br>
+                <div><input class="submit" type="submit" style="background-color: rgb(252, 20, 20); border: none; border-radius: 5px;"></div>  
+                <br>
+                <input type="reset" style="background-color: rgb(90, 90, 226); border: none; border-radius: 5px;">
+
+            </form>
+        </div>
+    </body>
+</html>
